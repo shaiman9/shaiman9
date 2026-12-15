@@ -2,11 +2,15 @@
 
 I’m an AI/ML developer with a BS in Artificial Intelligence from **FAST-NUCES Islamabad** (2026). I work on speech recognition, natural language processing, and computer vision. I also build the APIs and web interfaces for the models I train.
 
-## MedFlowAI
+## Featured project · [MedFlowAI](https://github.com/shaiman9/MedFlowAI)
 
-For my final-year project, I co-developed a bilingual clinical platform with **FastAPI and React**. It handles patient intake in Urdu and English, identifies speakers during consultations, and drafts notes for doctors to review and approve.
+[![MedFlowAI — From Urdu speech to doctor-reviewed notes. Explore the desktop and mobile screens.](https://raw.githubusercontent.com/shaiman9/MedFlowAI/main/screens/medflowai.png)](https://github.com/shaiman9/MedFlowAI)
 
-One challenge was recognizing medicine names in Urdu. I fine-tuned **Whisper large-v3** with **QLoRA** on **11,478 audio clips**. After correcting transcripts against a medicine catalog, the system matched **64% of medicine names exactly** on held-out recordings.
+I co-developed **MedFlowAI** with **FastAPI and React** for my final-year project. It connects bilingual patient intake, consultation transcription and doctor-reviewed notes. Patients can ask follow-up questions in Urdu or English about their approved visit record.
+
+I fine-tuned **Whisper large-v3** with **QLoRA** on **11,478 audio clips**. After checking the transcripts against a Pakistani medicine catalog, the system matched **64% of medicine names exactly** on held-out recordings.
+
+[Explore the project](https://github.com/shaiman9/MedFlowAI) · [View full screenshots](https://github.com/shaiman9/MedFlowAI#full-screenshots) · Source code is private
 
 ## Other projects
 
