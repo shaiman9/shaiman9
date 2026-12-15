@@ -13,7 +13,7 @@ One challenge was recognizing medicine names in Urdu. I fine-tuned **Whisper lar
 | Project | What I built |
 | --- | --- |
 | [**Text-to-image generation**](https://github.com/shaiman9/stable-diffusion-lora-coco) | Fine-tuned Stable Diffusion 1.5 with LoRA on 3,000 MS COCO images, checked prompt alignment with CLIP, and built a Gradio app. |
-| **Phone recommendation chatbot** | Built a chatbot that uses BERT to recommend phones from a catalog of Daraz listings, prices, and reviews. |
+| [**Daraz Chatbot**](https://github.com/shaiman9/daraz-chatbot) | Used Selenium to scrape 100 phone listings from Daraz, built a Flask chatbot with MiniLM for product search, and visualized prices and ratings with Chart.js. |
 | **Flight delay prediction** | Trained and cross-validated an XGBoost model to predict departure delays and served predictions through Flask. |
 | [**FlyRank ML internship**](https://github.com/shaiman9/ML-Internship) | Tested a rule for selecting 50 of 30,000 pages for review and measured how data leakage inflated a decision tree’s score. |
 
